@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R6 Defensive Operator Filter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>R6 Defensive Operator Filter</h1>
+            <p>Filter defensive operators by gadgets, weapons, and strategic roles</p>
+        </header>
+
+        <main>
+            <section class="filter-panel">
+                <div class="filter-section">
+                    <h3>GADGET FILTERS</h3>
+                    <div class="filter-group">
+                        <label><input type="checkbox" data-category="gadget" data-filter="C4"> C4</label>
+                        <label><input type="checkbox" data-category="gadget" data-filter="Deployable Shield"> Deployable Shield</label>
+                        <label><input type="checkbox" data-category="gadget" data-filter="Barbed Wire"> Barbed Wire</label>
+                        <label><input type="checkbox" data-category="gadget" data-filter="Proximity Alarm"> Proximity Alarm</label>
+                        <label><input type="checkbox" data-category="gadget" data-filter="Impact Grenade"> Impact Grenade</label>
+                        <label><input type="checkbox" data-category="gadget" data-filter="Bulletproof Camera"> Bulletproof Camera</label>
+                        <label><input type="checkbox" data-category="gadget" data-filter="Observation Blocker"> Observation Blocker</label>
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <h3>WEAPON FILTERS</h3>
+                    <div class="filter-group">
+                        <label><input type="checkbox" data-category="weapon" data-filter="ACOG"> ACOG</label>
+                        <label><input type="checkbox" data-category="weapon" data-filter="Any Shotgun"> Any Shotgun</label>
+                        <label><input type="checkbox" data-category="weapon" data-filter="Realistic Shotgun"> Realistic Shotgun</label>
+                        <label><input type="checkbox" data-category="weapon" data-filter="Secondary Shotgun"> Secondary Shotgun</label>
+                        <label><input type="checkbox" data-category="weapon" data-filter="Special Shotgun"> Special Shotgun</label>
+                    </div>
+                </div>
+
+                <div class="filter-section">
+                    <h3>STRATEGIC FILTERS</h3>
+                    <div class="filter-group">
+                        <label><input type="checkbox" data-category="strategic" data-filter="Wall Denial"> Wall Denial</label>
+                        <label><input type="checkbox" data-category="strategic" data-filter="Plant Denial"> Plant Denial</label>
+                        <label><input type="checkbox" data-category="strategic" data-filter="Burns"> Burns</label>
+                        <label><input type="checkbox" data-category="strategic" data-filter="Traps"> Traps</label>
+                        <label><input type="checkbox" data-category="strategic" data-filter="Time Waste"> Time Waste</label>
+                        <label><input type="checkbox" data-category="strategic" data-filter="Info"> Info</label>
+                        <label><input type="checkbox" data-category="strategic" data-filter="Info Denial"> Info Denial</label>
+                        <label><input type="checkbox" data-category="strategic" data-filter="Support"> Support</label>
+                        <label><input type="checkbox" data-category="strategic" data-filter="Power positions"> Power Positions</label>
+                        <label><input type="checkbox" data-category="strategic" data-filter="Roamers"> Roamer</label>
+                    </div>
+                </div>
+
+                <button id="clear-filters" class="clear-btn">Clear Filters</button>
+            </section>
+
+            <section class="results-panel">
+                <div id="results-count" class="results-count"></div>
+                <div id="no-results" class="no-results" style="display: none;">
+                    <p>No results found</p>
+                </div>
+                <div id="operator-grid" class="operator-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
